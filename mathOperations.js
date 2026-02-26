@@ -1,16 +1,16 @@
-function add(a, b) {
+function addNumbers(a, b) {
   return a + b;
 }
 
-function subtract(a, b) {
+function subtractNumbers(a, b) {
   return a - b;
 }
 
-function multiply(a, b) {
+function multiplyNumbers(a, b) {
   return a * b;
 }
 
-function divide(a, b) {
+function divideNumbers(a, b) {
   if (b === 0) {
     throw new Error('Cannot divide by zero');
   }
@@ -18,8 +18,8 @@ function divide(a, b) {
 }
 
 export default {
-  add,
-  subtract,
-  multiply,
-  divide,
+  addNumbers,
+  subtractNumbers,
+  multiplyNumbers,
+  divideNumbers,
 };
