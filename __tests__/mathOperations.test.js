@@ -1,4 +1,4 @@
-const { add, subtract, multiply, divide } = require('../mathOperations');
+const { add, subtract, multiply, divide } = require('../mathOperations').default;
 
 describe('Math Operations', () => {
   test('add should return the sum of two numbers', () => {
