@@ -1,0 +1,17 @@
+{
+  "name": "introducing-high-school-students-to-version-control",
+  "version": "1.0.0",
+  "description": "This repository is an exercise demonstrating basic software development practices, including Git version control, continuous integration via GitHub Actions, and Quality Assurance with Python unit testing.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "jest": "^30.2.0"
+  }
+}
